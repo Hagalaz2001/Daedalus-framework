@@ -11,21 +11,21 @@
     ]
   },
   "imports": {
-    "@anthropic-ai/sdk": "npm:@anthropic-ai/sdk@1.8.0",
-    "@google/stitch-sdk": "npm:@google/stitch-sdk@0.3.5",
+    "@anthropic-ai/sdk": "npm:@anthropic-ai/sdk@1.14.0",
+    "@google/stitch-sdk": "npm:@google/stitch-sdk@0.4.0",
     "@std/assert": "jsr:@std/assert@1.0.19",
     "@std/dotenv": "jsr:@std/dotenv@0.225.8",
     "@tailwindcss/vite": "npm:@tailwindcss/vite@4.3.5",
-    "@types/react": "npm:@types/react@19.3.0",
+    "@types/react": "npm:@types/react@19.3.3",
     "@types/react-dom": "npm:@types/react-dom@19.3.0",
     "@vitejs/plugin-react": "npm:@vitejs/plugin-react@6.3.0",
     "cheerio": "npm:cheerio@1.2.0",
-    "lucide-react": "npm:lucide-react@1.73.0",
+    "lucide-react": "npm:lucide-react@1.84.0",
     "playwright-core": "npm:playwright-core@1.65.1",
     "react": "npm:react@19.3.1",
     "react-dom": "npm:react-dom@19.3.1",
     "tailwindcss": "npm:tailwindcss@4.3.5",
-    "vite": "npm:vite@8.3.8"
+    "vite": "npm:vite@8.4.0"
   },
   "tasks": {
     "start": "deno run -A server/main.ts",
